@@ -1,0 +1,112 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* Glass Card */
+.container {
+    backdrop-filter: blur(15px);
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 40px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 0 40px rgba(0, 255, 255, 0.2);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Title */
+h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+/* Timer Display */
+.time {
+    font-size: 50px;
+    font-weight: bold;
+    margin: 25px 0;
+    color: #00f7ff;
+    text-shadow: 0 0 20px #00f7ff;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.buttons button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    color: white;
+}
+
+/* Individual Button Colors */
+.buttons button:nth-child(1) {
+    background: linear-gradient(45deg, #00ff87, #60efff);
+}
+
+.buttons button:nth-child(2) {
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+}
+
+.buttons button:nth-child(3) {
+    background: linear-gradient(45deg, #f7971e, #ffd200);
+}
+
+.buttons button:nth-child(4) {
+    background: linear-gradient(45deg, #8e2de2, #4a00e0);
+}
+
+/* Hover Effect */
+.buttons button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px rgba(255,255,255,0.6);
+}
+
+/* Lap Section */
+#laps {
+    margin-top: 20px;
+    max-height: 150px;
+    overflow-y: auto;
+    list-style: none;
+}
+
+#laps li {
+    background: rgba(255,255,255,0.1);
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 10px;
+    font-size: 14px;
+    border-left: 3px solid #00f7ff;
+}
+
+/* Scrollbar Styling */
+#laps::-webkit-scrollbar {
+    width: 5px;
+}
+
+#laps::-webkit-scrollbar-thumb {
+    background: #00f7ff;
+    border-radius: 10px;
+}
